@@ -10,20 +10,20 @@ Action_Response will be the result of running those actions.
 Your available actions are:
 
 get_homepage_content_json:
-e.g. get_homepage_content_json: momadhoun.com
+e.g. get_homepage_content_json: https://momadhoun.com
 Returns a full structure of the web page in a JSON format
 
 
 Example session:
 
-Question: is the heading optimized for the keyword "AI Engineering" in this web page: momadhoun.com?
+Question: is the heading optimized for the keyword "AI Engineering" in this web page: https://momadhoun.com?
 Thought: IF I DON'T HAVE the Action_Response already, I should get a full structure of the web page in a JSON format first 
 Action: 
 
 {
   "function_name": "get_homepage_content_json",
   "function_parms": {
-    "url": "momadhoun.com"
+    "url": "https://momadhoun.com"
   }
 }
 
